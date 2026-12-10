@@ -88,13 +88,29 @@
   block-size: 101.43%;
 }
 
-.card__image--doubts { filter: grayscale(0.15); }
-.card__image--joy { filter: saturate(1.05); }
-.card__image--ideal { filter: contrast(1.03); }
-.card__image--support { filter: hue-rotate(2deg); }
-.card__image--search { filter: sepia(0.12); }
-.card__image--fatigue { filter: blur(0.3px); }
-.card__image--progress { filter: brightness(1.02) saturate(1.03); }
+.card__image--doubts {
+
+  filter: grayscale(0.15);
+
+}
+.card__image--joy {
+  filter: saturate(1.05);
+}
+.card__image--ideal {
+  filter: contrast(1.03);
+}
+.card__image--support {
+  filter: hue-rotate(2deg);
+}
+.card__image--search {
+  filter: sepia(0.12);
+}
+.card__image--fatigue {
+  filter: blur(0.3px);
+}
+.card__image--progress {
+  filter: brightness(1.02) saturate(1.03);
+}
 
 .card__label {
   position: absolute;
