@@ -84,14 +84,17 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .like-icon .heart,
-  .like-icon .sparks {
+  .like-icon.is-liked .heart,
+  .like-icon.is-liked .sparks {
     animation: none;
   }
 
   .like-icon .core,
   .like-icon .main-body,
   .like-icon .contour,
+  .like-icon:is(.is-liked, :hover, :active) .core,
+  .like-icon:is(.is-liked, :hover, :active) .main-body,
+  .like-icon:is(.is-liked, :hover, :active) .contour,
   .button,
   .button::before,
   .card__icon-button {
